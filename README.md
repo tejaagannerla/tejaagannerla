@@ -7,7 +7,7 @@ and REST APIs to Android and Unity/VR experiences. I'm currently looking for
 fresher opportunities in **software development, AI/ML, full-stack development
 and data analysis**.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tejaa-gannerla-20250930)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gannerla-nikhil-teja-202509308)
 [![GitHub](https://img.shields.io/badge/GitHub-tejaagannerla-181717?logo=github&logoColor=white)](https://github.com/tejaagannerla)
 [![Email](https://img.shields.io/badge/Email-tejaagannerla%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:tejaagannerla@gmail.com)
 
@@ -56,5 +56,5 @@ production-ready Python development.
 I'm open to fresher roles, internships and project collaboration in Hyderabad
 or remote teams.
 
-- LinkedIn: [linkedin.com/in/tejaa-gannerla-20250930](https://www.linkedin.com/in/tejaa-gannerla-20250930)
+- LinkedIn: [linkedin.com/in/gannerla-nikhil-teja-202509308](https://www.linkedin.com/in/gannerla-nikhil-teja-202509308)
 - Email: [tejaagannerla@gmail.com](mailto:tejaagannerla@gmail.com)
